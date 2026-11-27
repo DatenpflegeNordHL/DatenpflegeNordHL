@@ -48,4 +48,4 @@ This is the contribution profile associated with **Datenpflege Nord**. Client wo
 
 [Browse public merged pull requests](https://github.com/search?q=author%3ADatenpflegeNordHL+is%3Apr+is%3Amerged+is%3Apublic+-user%3ADatenpflegeNordHL+-user%3Adatenpflegenord-de&type=pullrequests)
 
-The contribution list refreshes daily from public upstream pull requests. Private repositories, pull-request bodies and client project details are excluded. The skills and development journey above are maintained manually so that activity is not mistaken for expertise.
+The link runs a live GitHub search over public upstream pull requests. The skills and development journey above are maintained manually so that activity is not mistaken for expertise.
