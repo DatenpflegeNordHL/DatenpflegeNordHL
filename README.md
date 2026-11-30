@@ -1,4 +1,4 @@
-# Dustin · Datenpflege Nord
+# Dustin Zander· Datenpflege-Nord.de
 
 **Full-Stack Developer · Web applications, APIs & AI automation**  
 Based in Lübeck, Germany · [datenpflege-nord.de](https://datenpflege-nord.de/)
