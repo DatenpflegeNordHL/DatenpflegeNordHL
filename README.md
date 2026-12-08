@@ -14,6 +14,9 @@ Merged pull requests in projects maintained by other teams, newest first within 
 - [#3097](https://github.com/aws/jsii-compiler/pull/3097) Require `declaration` in the minimal tsconfig rule set
 - [#2940](https://github.com/aws/jsii-compiler/pull/2940) Export base tsconfigs for the validation rule sets
 
+**Microsoft** · [microsoft/vscode-python-debugger](https://github.com/microsoft/vscode-python-debugger)
+- [#1155](https://github.com/microsoft/vscode-python-debugger/pull/1155) Activate in Python workspaces without an open Python file
+
 **NVIDIA** · [NVIDIA/ccluster](https://github.com/NVIDIA/ccluster)
 - [#341](https://github.com/NVIDIA/ccluster/pull/341) Version every main build as `<next>-dev.<N>`
 - [#340](https://github.com/NVIDIA/ccluster/pull/340) Enforce each verifier's deadline in the controller
