@@ -5,6 +5,39 @@ Based in Lübeck, Germany · [datenpflege-nord.de](https://datenpflege-nord.de/)
 
 I build web applications, connect systems through APIs and develop tools for practical automation. On GitHub I publish open-source contributions as verifiable work samples: investigating bugs, making focused fixes and adding regression coverage.
 
+## Accepted upstream contributions
+
+Merged pull requests in projects maintained by other teams, newest first within each group. Every link goes to the merged pull request.
+
+**Amazon Web Services** · [aws/jsii-compiler](https://github.com/aws/jsii-compiler)
+- [#3122](https://github.com/aws/jsii-compiler/pull/3122) Accept composite projects without `declaration` in the minimal tsconfig rule set
+- [#3097](https://github.com/aws/jsii-compiler/pull/3097) Require `declaration` in the minimal tsconfig rule set
+- [#2940](https://github.com/aws/jsii-compiler/pull/2940) Export base tsconfigs for the validation rule sets
+
+**NVIDIA** · [NVIDIA/ccluster](https://github.com/NVIDIA/ccluster)
+- [#341](https://github.com/NVIDIA/ccluster/pull/341) Version every main build as `<next>-dev.<N>`
+- [#340](https://github.com/NVIDIA/ccluster/pull/340) Enforce each verifier's deadline in the controller
+
+**Google Cloud** · [GoogleCloudPlatform/k8s-aibom](https://github.com/GoogleCloudPlatform/k8s-aibom)
+- [#427](https://github.com/GoogleCloudPlatform/k8s-aibom/pull/427) Design 009: agent-sandbox lens
+
+**vLLM** · [vllm-project/router](https://github.com/vllm-project/router)
+- [#288](https://github.com/vllm-project/router/pull/288) Count Unicode characters in logprob offsets
+- [#287](https://github.com/vllm-project/router/pull/287) Advance the sequence read offset after `append_text`
+
+**OpenJarvis** · [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)
+- [#1198](https://github.com/open-jarvis/OpenJarvis/pull/1198) Parse `ask --json` output from stdout only
+- [#936](https://github.com/open-jarvis/OpenJarvis/pull/936) Resolve MLX model ids before inference
+- [#921](https://github.com/open-jarvis/OpenJarvis/pull/921) Keep the desktop install working on Python 3.10
+- [#708](https://github.com/open-jarvis/OpenJarvis/pull/708) Preserve Gemini tool calls while streaming
+
+**Other projects**
+- [ccfos/nightingale#3367](https://github.com/ccfos/nightingale/pull/3367) Use the configured database in the PostgreSQL client
+- [blacklanternsecurity/bbot#3415](https://github.com/blacklanternsecurity/bbot/pull/3415) Clarify the Version Updater workflow name
+- [xemu-project/xemu#3138](https://github.com/xemu-project/xemu/pull/3138) Use RGBA swizzles for color values in generated GLSL
+
+[All merged public pull requests (live GitHub search)](https://github.com/search?q=author%3ADatenpflegeNordHL+is%3Apr+is%3Amerged+is%3Apublic+-user%3ADatenpflegeNordHL+-user%3Adatenpflegenord-de&type=pullrequests)
+
 ## Working with businesses
 
 Through **Datenpflege Nord** I support businesses in Lübeck and Schleswig-Holstein when manual handovers, disconnected systems or an unclear web presence slow down their work.
@@ -40,12 +73,4 @@ Every project starts by defining the actual problem. Then comes the smallest sen
 
 My work connects three areas: building websites and web applications, integrating services and data flows, and developing AI-assisted automation. That experience informs how I approach contributions: understand the failure, fix the relevant boundary and make the behaviour testable.
 
-Public work includes Python packaging compatibility, model identifier resolution, streamed tool calls and a Go database configuration fix. The linked pull requests below document the changes accepted by upstream maintainers.
-
-This is the contribution profile associated with **Datenpflege Nord**. Client work and internal systems remain private. Public forks are contribution workspaces; their upstream projects belong to their respective maintainers.
-
-## Recent accepted contributions
-
-[Browse public merged pull requests](https://github.com/search?q=author%3ADatenpflegeNordHL+is%3Apr+is%3Amerged+is%3Apublic+-user%3ADatenpflegeNordHL+-user%3Adatenpflegenord-de&type=pullrequests)
-
-The link runs a live GitHub search over public upstream pull requests. The skills and development journey above are maintained manually so that activity is not mistaken for expertise.
+This is the contribution profile associated with **Datenpflege Nord**. Client work and internal systems remain private. Public forks are contribution workspaces; their upstream projects belong to their respective maintainers. The list above is updated by hand when a pull request is merged; open pull requests are not listed.
